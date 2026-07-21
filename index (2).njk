@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Personagens
+permalink: /personagens/
+---
+<h1 class="display">Personagens</h1>
+<p class="label">{{ collections.personagens.length }} registrados</p>
+
+<div class="grid">
+{% for item in collections.personagens %}
+  <div class="card">
+    <a href="{{ item.url }}">{{ item.data.title }}</a>
+    {% if item.data.status %}<p>{{ item.data.status }}</p>{% endif %}
+  </div>
+{% endfor %}
+</div>

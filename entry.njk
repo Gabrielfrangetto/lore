@@ -1,0 +1,15 @@
+---
+layout: base.njk
+title: Buscar
+permalink: /busca/
+---
+<h1 class="display">Buscar no arquivo</h1>
+<div id="search"></div>
+
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet">
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    new PagefindUI({ element: "#search", showSubResults: true });
+  });
+</script>
